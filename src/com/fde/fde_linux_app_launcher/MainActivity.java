@@ -44,7 +44,6 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         context = this;
-		setWindowDecorationStatus(Window.WINDOW_DECORATION_FORCE_HIDE);
 
         try {
             String openParams = getIntent().getStringExtra("openParams");
